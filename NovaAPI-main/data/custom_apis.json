@@ -1,0 +1,20 @@
+{
+  "rrr": {
+    "posts": [
+      {
+        "id": 1,
+        "title": "React Best Practices",
+        "author": "Rudra",
+        "likes": 120,
+        "published": true
+      },
+      {
+        "id": 2,
+        "title": "Modern Tailwind UI",
+        "author": "Vivek",
+        "likes": 85,
+        "published": false
+      }
+    ]
+  }
+}
